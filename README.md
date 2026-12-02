@@ -27,4 +27,4 @@ Whether you are looking to force DirectX 12, switch to Vulkan, or apply advanced
 Get the latest version of the tool and start optimizing your games today by visiting the releases page:
 
 👉 **[Download from Releases](../../releases)**
-                   
+                    
